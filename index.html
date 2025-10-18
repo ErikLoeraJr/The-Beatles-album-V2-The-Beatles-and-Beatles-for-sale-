@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Latest compiled and minified CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Latest compiled JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Archivo con datos de álbumes -->
+    <script src="albums.js"></script>
+    
+    <title>Ejercicio 8 The Fab Four</title>
+    <style>
+        .album{
+            background-color: #414141;
+            color: #fff;
+        }
+        h2{
+            font-size: 18px;
+        }
+        .song-item {
+            cursor: pointer;
+            transition: background-color 0.3s;
+            padding: 5px;
+            border-radius: 3px;
+        }
+        .song-item:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+        .song-item.active {
+            background-color: rgba(255, 193, 7, 0.3);
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <!--Barra de navegacion-->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">The Beatles</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">HOME</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">BAND</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">TOUR</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">ABOUT</a>
+                    </li>
+
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <!--Fin de barra de navegacion-->
+
+    <!--Carrusel-->
+
+    <div id="carouselExampleIndicators" class="carousel slide">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"
+                aria-label="Slide 4"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="/Ejercicio8/imagenes/abbey_road.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="/Ejercicio8/imagenes/thebeatles_2.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="/Ejercicio8/imagenes/thebeatles_1962.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="/Ejercicio8/imagenes/The-Beatles-1.jpg" class="d-block w-100" alt="...">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <!--Fin del carrusel-->
+
+    <!--Inicio the Fab Four-->
+    <div id="the-fab-four">
+        <div class="container-fluid mt-5">
+            <div class="row">
+                <div class="col-md-12 text-center pt-5">
+                    <img src="imagenes/The-Beatles-Logo.jpg" alt="The Beatles Logo" class="img-fluid">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12 text-center pt-5">
+                    <h1>THE FAB FOUR</h1>
+                </div>
+                <div class="col-md-6 offset-md-3 text-center pt-3">
+                    <p>
+                        Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                        Dolorem debitis necessitatibus repudiandae eius doloribus.
+                        Dolorem cumque illo fugiat eligendi praesentium! Vitae nesciunt
+                        dolores velit corrupti non consequatur, cum ea atque? Lorem, ipsum
+                        dolor sit amet consectetur adipisicing elit. Repudiandae eligendi
+                        aspernatur aliquam sequi perferendis ullam ut hic quas aperiam optio
+                        quisquam doloremque quis eius distinctio, laudantium commodi dolore
+                        impedit Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                        Quaerat veritatis, temporibus, omnis doloribus iste similique nisi
+                        sit ex vitae magnam harum quibusdam soluta odit porro eaque ea iure
+                        voluptatum facere?
+                    </p>
+                </div>
+            </div>
+
+        </div>
+        <div class="container mt-5">
+            <div class="row">
+                <div class="col-md-3 col-sm-6 text-center mt-2">
+                    <h2>Jhon Lenon</h2>
+                    <img src="imagenes/john-lennon.jpg" alt="Jhon Lenon" class="rounded-circle" width="70%">
+
+                </div>
+                <div class="col-md-3 col-sm-6 text-center mt-2">
+                    <h2>Paul Mccartney</h2>
+                    <img src="imagenes/paul-mccartney.jpg" alt="Jhon Lenon" class="rounded-circle" width="70%">
+
+                </div>
+                <div class="col-md-3 col-sm-6 text-center mt-2">
+                    <h2>George Harrison</h2>
+                    <img src="imagenes/george-harrison.jpg" alt="Jhon Lenon" class="rounded-circle" width="70%">
+
+                </div>
+                <div class="col-md-3 col-sm-6 text-center mt-2">
+                    <h2>Ringo Star</h2>
+                    <img src="imagenes/ringo-starr.jpg" alt="Jhon Lenon" class="rounded-circle" width="70%">
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--Fin the Fab Four-->
+
+    <!--Albums-->
+
+    <div id="albums" class="mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <h3 class="m-5">ALBUMS</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="container album p-5">
+            <div class="row">
+                <div class="col-md-6 col-sm-12">
+                    <h4 class="text-center pb-5">The Beatles</h4>
+                    <ol id="album1-songs">
+                        <!-- Las canciones se cargarán dinámicamente -->
+                    </ol>
+                </div>
+
+                <div class="col-md-6 col-sm-12">
+                    <iframe style="width: 90%" height="280" src=""
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen id="video-album1">
+                    </iframe>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!--Fin de albums-->
+
+    <!--Album2-->
+    
+    <div id="albums" class="mt-5">
+        <div class="container album p-5">
+            <div class="row">
+                <div class="col-md-6 col-sm-12">
+                    <h4 class="text-center pb-5">Beatles for Sale</h4>
+                    <ol id="album2-songs">
+                        <!-- Las canciones se cargarán dinámicamente -->
+                    </ol>
+                </div>
+
+                <div class="col-md-6 col-sm-12">
+                    <iframe style="width: 90%" height="280" src=""
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen id="video-album2">
+                    </iframe>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!--fin album2-->
+
+    <!--Pie de página-->
+<footer class="bg-dark text-white text-center">
+
+    <div class="container">
+        <img src="/Ejercicio8/imagenes/abbey_road_street.webp" alt="The Beatles" class="img-fluid mb-3" style="max-height: 100px;">
+    </div>
+ 
+    <div class="container">
+        <h1 class="display-5">The Beatles</h1>
+        <p class="lead">Derechos Reservados - Liverpool</p>
+    </div>
+</footer>
+<!--Fin Pie de página-->
+
+<script>
+    // Cargar los datos cuando la página esté lista
+    document.addEventListener('DOMContentLoaded', function() {
+        // Cargar primer álbum (The Beatles)
+        const album1 = albums[0];
+        const album1Songs = document.getElementById('album1-songs');
+        const videoAlbum1 = document.getElementById('video-album1');
+        
+        // Establecer primer video
+        if (album1.canciones.length > 0) {
+            videoAlbum1.src = album1.canciones[0].url;
+        }
+        
+        // Crear elementos de lista para cada canción
+        album1.canciones.forEach((cancion, index) => {
+            const li = document.createElement('li');
+            li.textContent = cancion.nombre;
+            li.className = 'song-item';
+            if (index === 0) li.classList.add('active');
+            
+            li.addEventListener('click', function() {
+                // Actualizar video
+                videoAlbum1.src = cancion.url;
+                
+                // Remover clase active de todos los elementos
+                document.querySelectorAll('#album1-songs .song-item').forEach(item => {
+                    item.classList.remove('active');
+                });
+                
+                // Agregar clase active al elemento clickeado
+                this.classList.add('active');
+            });
+            
+            album1Songs.appendChild(li);
+        });
+
+        // Cargar segundo álbum (Beatles for Sale)
+        const album2 = albums[1];
+        const album2Songs = document.getElementById('album2-songs');
+        const videoAlbum2 = document.getElementById('video-album2');
+        
+        // Establecer primer video
+        if (album2.canciones.length > 0) {
+            videoAlbum2.src = album2.canciones[0].url;
+        }
+        
+        // Crear elementos de lista para cada canción
+        album2.canciones.forEach((cancion, index) => {
+            const li = document.createElement('li');
+            li.textContent = cancion.nombre;
+            li.className = 'song-item';
+            if (index === 0) li.classList.add('active');
+            
+            li.addEventListener('click', function() {
+                // Actualizar video
+                videoAlbum2.src = cancion.url;
+                
+                // Remover clase active de todos los elementos
+                document.querySelectorAll('#album2-songs .song-item').forEach(item => {
+                    item.classList.remove('active');
+                });
+                
+                // Agregar clase active al elemento clickeado
+                this.classList.add('active');
+            });
+            
+            album2Songs.appendChild(li);
+        });
+    });
+</script>
+
+</body>
+
+</html>
